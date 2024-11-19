@@ -1,3 +1,8 @@
+## Enable Sync
+
+- Make sure iCloud sync is enabled in Unwatched on all of your devices under Library → Settings → User Data → Sync via iCloud
+- Restart the app after turning on the setting 
+
 ## General iCloud troubleshooting
 
 - Make sure you are signed into iCloud with the same account on all devices. On iOS, this is the very top menu item in the system settings.
@@ -13,7 +18,7 @@
 - Do not restore from backup yet. Manually add one subscription (e.g., via the in-app browser) on one device. A cloud symbol should appear next to the reload button.
 - Keep both apps open and allow them to sync. You don’t need to force quit or enable/disable sync; simply returning to the home screen and reopening the app can encourage syncing on the second device.
 - Refresh the app and see if the inbox/queue entries appear.
-- If the sync works, feel free to restore from your backup on one device and wait for it to sync to your second one. If you don’t want to see YouTube #shorts, you can discard them via Settings → Videos → #shorts → discard, which avoids syncing them unnecessarily.
+- If the sync works, feel free to restore from your backup on one device and wait for it to sync to your second one.
 
 ## Still nothing? Delete the App and All iCloud/CloudKit Data
 
