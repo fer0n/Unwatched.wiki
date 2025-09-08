@@ -1,5 +1,13 @@
-Unwatched und dessen Entwickler nehmen Ihren Datenschutz sehr ernst. Abgesehen von den Informationen, die Apple Entwicklern zur Verfügung stellt und die Sie selbst bereitstellen können, verwendet Unwatched keine Analyse- oder Werberahmenwerke von Drittanbietern. Unwatched protokolliert keine Informationen über Sie und hat kein Interesse daran.
+Unwatched und der Entwickler nehmen deinen Datenschutz sehr ernst.
 
-Unwatched sammelt, überträgt, verteilt oder verkauft Ihre Daten nicht.
+## Persönliche Daten
 
-Die App zeigt die YouTube-Website an und verwendet die YouTube iFrame API, um YouTube-Videos einzubetten. Während Unwatched selbst keine Daten von Ihnen sammelt, beachten Sie bitte, dass YouTube gemäß seiner eigenen Datenschutzrichtlinien Daten erfassen kann, wenn Sie mit dessen Inhalten interagieren. Für weitere Informationen darüber, wie YouTube Ihre Daten sammelt und verarbeitet, lesen Sie bitte die [YouTube-Datenschutzerklärung](https://policies.google.com/privacy).
+Unwatched sammelt keine persönlichen Daten. Alle App-Daten werden lokal auf deinem Gerät gespeichert oder über deinen privaten iCloud-Account synchronisiert (falls die Synchronisation aktiviert ist). Unwatched sammelt, überträgt, verbreitet oder verkauft keine deiner Daten.
+
+## Analytics
+
+Unwatched verwendet TelemetryDeck für anonyme Nutzungsanalytik, um die App zu verbessern. Dies umfasst nur anonyme, aggregierte Daten über App-Nutzungsmuster und identifiziert keine einzelnen Nutzer. Weitere Informationen findest du in der [TelemetryDeck Datenschutzerklärung](https://telemetrydeck.com/privacy/).
+
+## YouTube Integration
+
+Die App zeigt die YouTube-Website an und verwendet die YouTube iFrame API zum Einbetten von Videos. YouTube kann Daten sammeln, wenn du mit deren Inhalten interagierst, gemäß [YouTubes Datenschutzerklärung](https://policies.google.com/privacy).
